@@ -33,8 +33,7 @@ references:
   authors:
   - family-names: Grothendieck
     given-names: Alexandre
-  doi: 10.5281/zenodo.22661829
-  url: https://doi.org/10.5281/zenodo.22661829
+  url: https://github.com/KokunoYumeto/fga-ko/releases/tag/fga-ko-2026-09-08-complete-r1
   version: 2026-09-08-complete-r1
   year: '2026'
   languages:

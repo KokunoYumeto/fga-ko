@@ -6,8 +6,6 @@ The primary artifact is the 140-page cumulative reader. It contains all 17 canon
 
 The reader was produced in one four-pass convergence build and then received one whole-reader aggregate inspection. There were no per-section or per-small-unit inspection loops and no repeated whole-reader run. This edition is maintained rigorously, but it does not claim perfection, infallibility, critical-edition status, external certification, or endorsement. Confirmed defects will be corrected in later immutable versions in the same lineage.
 
-- Stable DOI: https://doi.org/10.5281/zenodo.22661828
-- Exact version DOI: https://doi.org/10.5281/zenodo.22661829
 - Canonical repository: https://github.com/KokunoYumeto/fga-ko
 - French authority: https://github.com/KokunoYumeto/fga-fr
 - English semantic witness: https://github.com/KokunoYumeto/fga-en
