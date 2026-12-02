@@ -4,6 +4,10 @@
 FGA)의 한국어 완역입니다. 1957–1962년 부르바키 세미나(Séminaire Bourbaki) 강연 149, 182, 190, 195, 212, 221, 232,
 236과 각 강연의 정오표 및 보충, 1962년 논평을 한 권에 담았습니다.
 
+## 최신판 (2026년 12월 2일)
+
+한국어 본문 전체를 교정된 프랑스어 원문 및 원본 스캔과 쪽마다 대조한 교정판입니다 (원문 211쪽, 인쇄본의 오류와 교정 348항목의 부록 포함): [독본 PDF](https://github.com/KokunoYumeto/fga-ko/releases/download/fga-ko-2026-12-02/00_FGA_ko_READER.pdf) (127쪽), [LaTeX 원본](https://github.com/KokunoYumeto/fga-ko/releases/download/fga-ko-2026-12-02/01_FGA_ko_SOURCES.zip), [대조 기록](https://github.com/KokunoYumeto/fga-ko/releases/download/fga-ko-2026-12-02/02_FGA_ko_zh_CHECK_RECORDS.zip). 대조와 교정: GPT-6 Astra (OpenAI), ChatGPT Pro mode, 2026년 12월 1–2일. [릴리스 노트](https://github.com/KokunoYumeto/fga-ko/releases/tag/fga-ko-2026-12-02).
+
 ## 만든 방법
 
 한국어 번역, 교정, 편집, 조판은 AI가 했습니다. 번역의 기준은 프랑스어 원문([fga-fr](https://github.com/KokunoYumeto/fga-fr)의
